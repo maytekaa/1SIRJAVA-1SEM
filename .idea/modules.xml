@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/05-primeiros-exercicios/05-primeiros-exercicios.iml" filepath="$PROJECT_DIR$/05-primeiros-exercicios/05-primeiros-exercicios.iml" />
+      <module fileurl="file://$PROJECT_DIR$/06-estrutura-selecao/06-estrutura-selecao.iml" filepath="$PROJECT_DIR$/06-estrutura-selecao/06-estrutura-selecao.iml" />
+      <module fileurl="file://$PROJECT_DIR$/09-estrutura-repeticao/09-estrutura-repeticao.iml" filepath="$PROJECT_DIR$/09-estrutura-repeticao/09-estrutura-repeticao.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/1SIRJAVA-1SEM.iml" filepath="$PROJECT_DIR$/.idea/1SIRJAVA-1SEM.iml" />
+    </modules>
+  </component>
+</project>
